@@ -2,13 +2,12 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ================= CONFIGURACIÓN DE CONTACTO =================
-  // Correo donde llegarán automáticamente los registros (vía FormSubmit.co).
-  // Al publicar la página en internet, el primer envío te mandará un correo
-  // de confirmación de FormSubmit; haz clic en "Activate Form" una sola vez.
+  // Endpoint privado de FormSubmit.co (enmascara el correo para evitar spam).
   const EMAIL_USER = 'gcastro2018';
   const EMAIL_DOMAIN = 'outlook.com';
   const CONTACT_EMAIL = `${EMAIL_USER}@${EMAIL_DOMAIN}`;
-  const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+  const FORM_TOKEN = 'fcc96cf78f39e886fbef5efe61eec71c18a3ef5c';
+  const FORM_ENDPOINT = `https://formsubmit.co/ajax/${FORM_TOKEN}`;
   const WHATSAPP_NUMBER = '526862561609';
 
   // ================= TOPBAR SCROLL STATE =================
