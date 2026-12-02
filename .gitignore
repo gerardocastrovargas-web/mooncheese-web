@@ -1,0 +1,9 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos locales no necesarios en producción (los originales se conservan localmente)
+LEEME.txt
+assets/*.png
+!assets/web/*.png
